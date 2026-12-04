@@ -2,7 +2,9 @@
 
 A premium, minimal home screen (launcher) for Android car head units, built for a 2nd gen Toyota Highlander but usable in any car. Big speed readout, date and weather, heading and elevation, a Now playing card, Bluetooth tire pressure sensors, and a radio screen for FYT head units.
 
-This is a shared test build. It is offered as-is, with no warranty. It does not change anything on your head unit: it is an app you can uninstall any time.
+This is a shared build that I test daily on my own head unit. It is offered as-is, with no warranty. It does not change anything on your head unit: it is an app you can uninstall any time.
+
+Built with Claude as my coding partner. I design the features, test every release on real hardware, and write up what breaks.
 
 ## Guide
 
